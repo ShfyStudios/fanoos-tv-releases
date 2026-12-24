@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>فانوس</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#12142b;font-family:system-ui,sans-serif}a{color:#241500;background:#ffb74a;border-radius:14px;padding:16px 26px;font-size:19px;font-weight:700;text-decoration:none}</style></head><body><a id="a">افتح واتساب</a><script>
+const M={ar:"جرّب «فانوس» على التلفزيون 🏮\nبيشغّل اشتراكك (قنوات وأفلام ومسلسلات) بشكل شيك وسهل لكل العيلة.\n\nللتثبيت: افتح برنامج Downloader على التلفزيون واكتب الكود 1825302\nأو من هنا: https://shfystudios.github.io/fanoos-tv-releases/\n\nفانوس مشغّل بس ومن غير قنوات، بتضيف عليه اشتراكك إنت.",
+en:"Try Fanoos on your TV 🏮\nIt plays your own subscription (channels, films and series) in a beautiful, easy way for the whole family.\n\nTo install: open Downloader on the TV and enter the code 1825302\nOr from here: https://shfystudios.github.io/fanoos-tv-releases/?l=en\n\nFanoos is a player only, with no channels of its own: you add your subscription."};
+const l=new URLSearchParams(location.search).get("l")==="en"?"en":"ar",u="https://wa.me/?text="+encodeURIComponent(M[l]);const a=document.getElementById("a");a.href=u;if(l==="en")a.textContent="Open WhatsApp";location.replace(u);
+</script></body></html>
