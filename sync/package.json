@@ -1,0 +1,8 @@
+{
+  "name": "fanoos-sync",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Keeps one family's TVs alike. Everything it holds was encrypted on the TV.",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.177.0" }
+}
